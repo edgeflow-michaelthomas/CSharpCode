@@ -34,6 +34,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G04BU01_Fahrkarte", "G04BU0
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G04BU02_Thermostat", "G04BU02_Thermostat\G04BU02_Thermostat.csproj", "{5E572057-B457-4784-9CB4-3FE1397506BA}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PraxisObjekteA01a", "PraxisObjekteA01a\PraxisObjekteA01a.csproj", "{720C2A28-AEBA-462C-BBE9-85365877240F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PraxisObjekteA01b", "PraxisObjekteA01b\PraxisObjekteA01b.csproj", "{C626E5AE-1ABB-4AC4-BFBD-B370A789D90A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -108,5 +112,13 @@ Global
 		{5E572057-B457-4784-9CB4-3FE1397506BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5E572057-B457-4784-9CB4-3FE1397506BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5E572057-B457-4784-9CB4-3FE1397506BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{720C2A28-AEBA-462C-BBE9-85365877240F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{720C2A28-AEBA-462C-BBE9-85365877240F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{720C2A28-AEBA-462C-BBE9-85365877240F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{720C2A28-AEBA-462C-BBE9-85365877240F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C626E5AE-1ABB-4AC4-BFBD-B370A789D90A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C626E5AE-1ABB-4AC4-BFBD-B370A789D90A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C626E5AE-1ABB-4AC4-BFBD-B370A789D90A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C626E5AE-1ABB-4AC4-BFBD-B370A789D90A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
