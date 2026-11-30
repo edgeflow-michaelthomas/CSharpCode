@@ -38,6 +38,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PraxisObjekteA01a", "Praxis
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PraxisObjekteA01b", "PraxisObjekteA01b\PraxisObjekteA01b.csproj", "{C626E5AE-1ABB-4AC4-BFBD-B370A789D90A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G04BU03_Uhrzeit", "G04BU03_Uhrzeit\G04BU03_Uhrzeit.csproj", "{2C87B923-4D54-42DE-B4A2-8A3255FE4DA4}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -120,5 +122,9 @@ Global
 		{C626E5AE-1ABB-4AC4-BFBD-B370A789D90A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C626E5AE-1ABB-4AC4-BFBD-B370A789D90A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C626E5AE-1ABB-4AC4-BFBD-B370A789D90A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2C87B923-4D54-42DE-B4A2-8A3255FE4DA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C87B923-4D54-42DE-B4A2-8A3255FE4DA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C87B923-4D54-42DE-B4A2-8A3255FE4DA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C87B923-4D54-42DE-B4A2-8A3255FE4DA4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
