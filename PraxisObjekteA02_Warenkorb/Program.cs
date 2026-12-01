@@ -1,5 +1,7 @@
 ﻿using PraxisObjekteA02_Warenkorb;
 
+Console.OutputEncoding = System.Text.Encoding.UTF8;
+
 var kaffee = new Artikel("Kaffee 500 g", 6.49m);
 var tasse = new Artikel("Tasse", 8.90m);
 var filter = new Artikel("Filtertüten", 1.99m);
