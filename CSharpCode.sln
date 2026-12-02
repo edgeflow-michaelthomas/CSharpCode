@@ -48,6 +48,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G05_Formen", "G05_Formen\G0
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G05U01_Lohnliste", "G05U01_Lohnliste\G05U01_Lohnliste.csproj", "{775E1731-CD2C-4773-8E48-4E7FB26B4020}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G05U03_LohnlisteErweitert", "G05U03_LohnlisteErweitert\G05U03_LohnlisteErweitert.csproj", "{D710D157-1982-48F2-805D-C0F6D70C48A5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -150,5 +152,9 @@ Global
 		{775E1731-CD2C-4773-8E48-4E7FB26B4020}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{775E1731-CD2C-4773-8E48-4E7FB26B4020}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{775E1731-CD2C-4773-8E48-4E7FB26B4020}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D710D157-1982-48F2-805D-C0F6D70C48A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D710D157-1982-48F2-805D-C0F6D70C48A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D710D157-1982-48F2-805D-C0F6D70C48A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D710D157-1982-48F2-805D-C0F6D70C48A5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
