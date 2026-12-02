@@ -1,6 +1,6 @@
 ﻿namespace G05_Fahrzeuge;
 
-public class Fahrzeug
+public abstract class Fahrzeug
 {
     public string Marke { get; }
     public int Kilometer { get; protected set; } = 0;
@@ -15,11 +15,8 @@ public class Fahrzeug
     {
         Kilometer += km;
     }
-    
-    public virtual void Hupen()
-    {
-        Console.WriteLine("Möp");
-    }
+
+    public abstract void Hupen();
 
     public override string ToString()
     {

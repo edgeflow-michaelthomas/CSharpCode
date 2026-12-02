@@ -9,6 +9,11 @@ public class Auto : Fahrzeug
         AnzahlTueren = anzahlTueren;
     }
 
+    public override void Hupen()
+    {
+        Console.WriteLine("Mööp");
+    }
+
     public override string ToString()
     {
         return "Ich bin ein Auto der Marke " + Marke + " mit " + AnzahlTueren + " Türen";
