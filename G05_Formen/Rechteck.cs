@@ -1,6 +1,6 @@
 ﻿namespace G05_Formen;
 
-public class Rechteck
+public class Rechteck : Form
 {
     private double _breite;
     private double _hoehe;
@@ -62,12 +62,12 @@ public class Rechteck
         _hoehe = hoehe;
     }
 
-    public double Flaeche()
+    public override double Flaeche()
     {
         return _breite * _hoehe;
     }
     
-    public double Umfang()
+    public override double Umfang()
     {
         return (_breite + _hoehe) * 2;
     }
@@ -83,7 +83,7 @@ public class Rechteck
         return $"{form} {_breite} x {_hoehe}: Fläche {Flaeche()}, Umfang {Umfang()}";
     }
     
-    public Rechteck Skaliere(double faktor)
+    public override Form Skaliere(double faktor)
     {
         return new Rechteck(_breite * faktor, _hoehe * faktor);
     }

@@ -1,17 +1,17 @@
 ﻿using G05_Formen;
 
-List<Rechteck> rechtecke = new List<Rechteck>();
-rechtecke.Add(new Rechteck(4, 2.5));
-rechtecke.Add(new Rechteck(3, 3));
-rechtecke.Add(new Rechteck(0.5, 12));
+List<Form> formen = new List<Form>();
 
-foreach (Rechteck item in rechtecke)
+formen.Add(new Rechteck(4, 2.5));
+formen.Add(new Rechteck(3, 3));
+formen.Add(new Rechteck(0.5, 12));
+formen.Add(new Kreis(1.0));
+formen.Add(new Kreis(28.0));
+
+foreach (Form item in formen)
 {
     Console.WriteLine($"{item}");
     
-    Rechteck itemSkaliert = item.Skaliere(2);
+    Form itemSkaliert = item.Skaliere(2);
     Console.WriteLine($"{itemSkaliert}");
 }
-
-Rechteck r = new Rechteck(2 ,4);
-Console.WriteLine(r.Umfang());
