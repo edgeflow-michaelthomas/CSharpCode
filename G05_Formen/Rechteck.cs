@@ -75,10 +75,10 @@
         return _breite == _hoehe;
     }
 
-    public string Beschreibung()
+    public override string ToString()
     {
         string form = IstQuadrat() ? "Quadrat" : "Rechteck";
-        return $"{form} {_breite} x {_hoehe}: Fläche {Flaeche}, Umfang {Umfang}";
+        return $"{form} {_breite} x {_hoehe}: Fläche {Flaeche()}, Umfang {Umfang()}";
     }
     
     public Rechteck Skaliere(double faktor)
