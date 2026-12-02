@@ -8,8 +8,10 @@ formen.Add(new Rechteck(0.5, 12));
 formen.Add(new Kreis(1.0));
 formen.Add(new Kreis(28.0));
 
+
 foreach (Form item in formen)
 {
+    item.Beschreibung();
     Console.WriteLine($"{item}");
     
     Form itemSkaliert = item.Skaliere(2);

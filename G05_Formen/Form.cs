@@ -1,19 +1,15 @@
 ﻿namespace G05_Formen;
 
-public class Form
+public abstract class Form
 {
-    public virtual double Flaeche()
+    public abstract double Flaeche();
+
+    public abstract double Umfang();
+
+    public abstract Form Skaliere(double faktor);
+
+    public string Beschreibung()
     {
-        return 0;
-    }
-    
-    public virtual double Umfang()
-    {
-        return 0;
-    }
-    
-    public virtual Form Skaliere(double faktor)
-    {
-        return new Form();
+        return $"Umfang: {Umfang():F2}, Fläche: {Flaeche():F2}";
     }
 }
