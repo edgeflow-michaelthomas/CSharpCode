@@ -1,4 +1,6 @@
-﻿public class Rechteck
+﻿namespace G05_Formen;
+
+public class Rechteck
 {
     private double _breite;
     private double _hoehe;
